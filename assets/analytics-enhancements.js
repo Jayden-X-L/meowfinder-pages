@@ -29,7 +29,7 @@
   script.src = 'https://www.googletagmanager.com/gtag/js?id=G-1L1R1CTELG';
   document.head.append(script);
 
-  var allowedEvents = ['scenario_select', 'search_routine_step', 'search_routine_check', 'cat_found', 'thanks_submit_success', 'cat_sound_play', 'volume_change', 'internal_link_click', 'page_ready', 'page_view'];
+  var allowedEvents = ['scenario_select', 'search_routine_step', 'search_routine_check', 'cat_found', 'thanks_submit_success', 'cat_sound_play', 'cat_sound_play_success', 'volume_change', 'internal_link_click', 'page_ready', 'page_view'];
   var allowedParams = ['scenario_id', 'step_number', 'item_number', 'checked', 'action', 'has_photo', 'consent_publish', 'language', 'sound_id', 'sound_name', 'sound_type', 'sound_file', 'value', 'href'];
 
   function track(eventName, params) {
